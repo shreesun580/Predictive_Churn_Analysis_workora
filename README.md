@@ -1,6 +1,5 @@
 # Customer Churn Prediction using Machine Learning
 
-Workora Internship
 
 ## Project Overview
 This project predicts customer churn probability using machine learning classification algorithms. It analyzes customer information and assigns Low, Medium, or High churn-risk categories to support customer retention strategies.
